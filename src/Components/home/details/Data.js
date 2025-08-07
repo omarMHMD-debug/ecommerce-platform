@@ -39,7 +39,7 @@ function Data({ products }) {
                     isPending ? 'Loading...' : filtered.map((product, index) => (
                         <div className="col-3" key={index}>
                             <div className='item'>
-                                <img src={require(`../../../backend/public/${product.filename}`)} className="right-menu-image" />
+                                <img src={require(`../../../backend/public/1684206328741.jpeg`)} className="right-menu-image" />
                                 <span>{product.name}</span>
 <button className='btn btn-success sty' onClick={() => navigate(`/show-details/${product._id}`, { state: data })}>Show details</button>
 <button className='btn btn-info sty' onClick={() => navigate('/sucessfull-purchase', { state: data })}>Buy now</button>
